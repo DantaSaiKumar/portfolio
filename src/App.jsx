@@ -1232,7 +1232,7 @@ export default function Portfolio() {
                 <a className="resume-drop-item" href="https://drive.google.com/file/d/1yGb5tgsUj5e9Uuxe-60eGHvOxhkeWNVa/view?usp=sharing" target="_blank" rel="noreferrer">
                   <span>👁️</span> View Resume
                 </a>
-                <a className="resume-drop-item" href="https://drive.google.com/file/d/1yGb5tgsUj5e9Uuxe-60eGHvOxhkeWNVa/view?usp=sharing" download target="_blank" rel="noreferrer">
+                <a className="resume-drop-item" href="https://drive.google.com/uc?export=download&id=1yGb5tgsUj5e9Uuxe-60eGHvOxhkeWNVa" download target="_blank" rel="noreferrer">
                   <span>⬇️</span> Download Resume
                 </a>
               </div>
